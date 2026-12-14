@@ -112,6 +112,15 @@ negative is day 4 (0.9483). On daily returns, Ridge gives small coefficients to
 month, quarter, day-of-year and year-end, and Lasso zeroes month and quarter
 out.
 
+## The figure in `figures/`
+
+`actual-vs-predicted.jpg` shows the gold price series from 2016 to 2023 with the
+model's prediction laid over it. Its title is "Actual vs Predicted (Linear
+Regression)" and the legend entry is "Predicted - Linear". The notebook's current
+cells train Ridge and Lasso and label their plots that way, so this image comes
+from an earlier run with a different model label. The data range it shows
+(roughly 1,050 to 2,100) matches the notebook's price series.
+
 ## What is specific to this project and what is standard
 
 Specific:

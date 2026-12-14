@@ -39,6 +39,18 @@ Full write-up of every step, the numbers it produced and the open questions:
 currency price columns; the saved run used `Date, USD, EUR, GBP, INR, AED, CNY`.
 Any CSV with that shape works: put it next to the notebook and run.
 
+## Figure
+
+![Actual vs Predicted](figures/actual-vs-predicted.jpg)
+
+`figures/actual-vs-predicted.jpg` plots actual gold price against the model's
+prediction from 2016 to 2023. Two things to know about it: it is titled "Linear
+Regression" and its legend says "Predicted - Linear", while the notebook's
+current code trains Ridge and Lasso (both linear models, so the label is loose
+rather than wrong), and the plots the notebook itself produces are labelled
+Ridge and Lasso. The figure therefore came from an earlier version of the model
+code, not from the cells as they stand.
+
 ## Results from the saved run
 
 From the outputs already stored in the notebook (not re-run here):
